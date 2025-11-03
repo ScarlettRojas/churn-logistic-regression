@@ -1,4 +1,4 @@
-cat > README.md << 'EOF'
+
 # Churn – Logistic Regression (Baseline)
 
 Notebook for customer churn prediction using Logistic Regression (clean baseline with clear metrics).
